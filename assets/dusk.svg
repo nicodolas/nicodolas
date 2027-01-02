@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Nguyễn Văn Hiếu · Odoo ERP Developer</title>
+  <desc id="desc">A black cat watches the sunset over a mountain lake.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1000" height="260" rx="20"/>
+    </clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#39316a"/>
+      <stop offset=".28" stop-color="#8968ac"/>
+      <stop offset=".52" stop-color="#f99a9b"/>
+      <stop offset=".7" stop-color="#ffcd91"/>
+    </linearGradient>
+    <radialGradient id="haze" cx=".75" cy=".54" r=".36" gradientTransform="translate(0 -.81) scale(1 2.5)">
+      <stop stop-color="#ffbb83"/>
+      <stop offset=".43" stop-color="#ff9679" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#ed8fbc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x2=".1" y2="1">
+      <stop stop-color="#ffaf92"/>
+      <stop offset=".38" stop-color="#b3739e"/>
+      <stop offset="1" stop-color="#3d376d"/>
+    </linearGradient>
+    <linearGradient id="dusk">
+      <stop stop-color="#17162e"/>
+      <stop offset=".32" stop-color="#211c40" stop-opacity=".98"/>
+      <stop offset=".44" stop-color="#29224d" stop-opacity=".9"/>
+      <stop offset=".63" stop-color="#352753" stop-opacity=".22"/>
+      <stop offset=".75" stop-color="#39254b" stop-opacity="0"/>
+    </linearGradient>
+    <path id="star" d="M0-7Q.7-.7 5 0Q.7.7 0 7Q-.7.7-5 0Q-.7-.7 0-7" fill="#fff0c7"/>
+    <path id="bird" d="M-10-4Q-4-4 0 1Q2-4 11-6Q4-3 0 4Q-3-1-10-4" fill="#462850"/>
+    <path id="leaf" d="M0 0Q-1-10 17-19Q16-6 0 0"/>
+    <g id="sprig">
+      <path d="M0 0Q16-27 47-36Q19-23 0 0"/>
+      <use href="#leaf" transform="translate(12 -15) rotate(-40)"/>
+      <use href="#leaf" transform="translate(20 -22) rotate(64)"/>
+      <use href="#leaf" transform="translate(31 -29) rotate(-24) scale(.85)"/>
+      <use href="#leaf" transform="translate(39 -33) rotate(48) scale(.9)"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1000v260H0z"/>
+    <path fill="url(#haze)" d="M0 0h1000v260H0z"/>
+    <circle cx="755" cy="124" r="62" fill="#ffd692" opacity=".2"/>
+    <circle cx="755" cy="124" r="49" fill="#ffeaaf"/>
+    <circle cx="755" cy="124" r="45" fill="#fff2c7"/>
+    <g fill="#ffe3c2" opacity=".5">
+      <path d="M505 80l41-2 27-1q18-7 34 0l43 1-15 2zm37 5 98-2 36 1-77 2z"/>
+      <path d="M780 96l39-3q17-10 34-5 22-16 39 0l59 4-52 4zm-15 6 89-3 24 2-76 2z"/>
+      <path d="M612 119l57-4 18 1 46-1-14 3-54 2z"/>
+    </g>
+    <use href="#bird" transform="translate(675 91) rotate(-9) scale(.87)"/>
+    <use href="#bird" transform="translate(696 75) rotate(12) scale(.52)"/>
+    <use href="#bird" transform="translate(651 85) rotate(15) scale(.46)"/>
+    <!-- Ridges recede into the sunset. -->
+    <path fill="#ce7790" d="M389 170l100-39 39-3 50 14 64-16 24 5 8-2 44 14 20-5 25 6 22-9 11 1 38-14 48-8 118 30v45H389z"/>
+    <path fill="#9b5985" d="M377 135l75-25 44 7 41-11 46 18 19 2 33 17 27-5 23 8 16 1 34 13 28-3 40-18 10 1 63-31 21-1 65-31 38 14v91H377z"/>
+    <path fill="#694579" d="M372 125l49-24 94 36 41-4 40 9 27-1 59 17 76 14 45-18 14-2 20-11 19-4 84-35 60 1v82H372z"/>
+    <path fill="#483361" d="M320 131l113-24 52 8 38 23 34 2 54 19 19 1 48 14H320zm444 45 52-14 27-12 21-4 52-17 84-31v80z"/>
+    <path fill="url(#water)" d="M255 174h745v86H255z"/>
+    <path fill="#3c2d5b" d="M360 169h246l67 7-80 3 32 4 78 2-83 4-79-2H360zm640-9-126 4-23 6-68 8 84 1-36 6 169-2z"/>
+    <path fill="#2b244d" d="M320 135l128 9 58 21 67 7 10 10-32 4 88 9-45 5 77 13-123 14-65 33H320zm680 23-115 23 16 5-74 9 105 2 68 35z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#ffdd9c" stroke-width="2.8" d="M718 176h71m-57 4h35m-49 3h58m-65 4h24m8 0h55m-74 4h39m-14 4h32m-47 4h26m7 0h14m-62 5h33m4 4h16m-30 6h17"/>
+      <path stroke="#ffb493" stroke-width="1.8" d="M697 179h17m71 6h21m-105 7h9m87 0h12m-130 7h32m63 5h37m-99 10h12m65-4h17m-69 11h27m-35 9h18m-108-24h34m112 16h12m-94-12h30"/>
+      <path stroke="#745083" stroke-width="2" d="M630 186h46m35 10h23m-58 9h28m-6 13h32m-70 14h57m88-23h38m-45 18h15m-49-16h14m-141-13h34"/>
+    </g>
+    <path fill="url(#dusk)" d="M0 0h1000v260H0z"/>
+    <g fill="#ffe6d9">
+      <circle cx="51" cy="53" r="1.4"/><circle cx="164" cy="34" r="1"/>
+      <circle cx="253" cy="62" r="1"/><circle cx="309" cy="24" r="1.6"/>
+      <circle cx="455" cy="54" r="1.3"/><circle cx="481" cy="47" r=".9"/>
+      <circle cx="528" cy="82" r="1"/><circle cx="572" cy="36" r="1.7"/>
+      <circle cx="627" cy="53" r="1"/><circle cx="710" cy="27" r="1.4"/>
+      <circle cx="738" cy="53" r="1"/><circle cx="825" cy="67" r="1.5"/>
+      <circle cx="883" cy="25" r="1"/><circle cx="583" cy="109" r="1"/>
+      <circle cx="175" cy="220" r="1.1"/><circle cx="339" cy="205" r="1"/>
+      <circle cx="520" cy="169" r="1.6"/><circle cx="534" cy="183" r=".9"/>
+      <circle cx="569" cy="203" r="1"/><circle cx="410" cy="235" r="1.4"/>
+    </g>
+    <use href="#star" x="99" y="43"/><use href="#star" x="396" y="44"/>
+    <use href="#star" x="558" y="102"/><use href="#star" x="803" y="36"/>
+    <use href="#star" x="494" y="198"/><use href="#star" x="64" y="208"/>
+    <path d="M572 66l107-45-105 47z" fill="#ffe6ca" opacity=".7"/>
+    <use href="#star" x="574" y="67"/>
+    <!-- Sill, cat and vines -->
+    <path fill="#16152c" d="M547 252l201-24 252-22v54H547z"/>
+    <path d="M571 249l177-21 252-22" stroke="#fca28b" stroke-width="2" fill="none"/>
+    <path d="M734 242l266-25v6z" fill="#4e365e"/>
+    <g fill="#17142a">
+      <path d="M844 219q-8-19 4-41 8-13 8-29-14-8-13-22l-1-25 15 12q11-4 22-1l13-14-1 26q6 14-9 25 7 19 16 32 13 20 4 33-8 10-25 10h-43q-5-7 10-6z"/>
+      <path d="M889 215c20 5 38-12 51 4s-3 32-30 25c-16-4-25 3-30 6" fill="none" stroke="#17142a" stroke-width="11" stroke-linecap="round"/>
+      <path d="M842 103l15 11q-11 4-14 15zm2 116q-8-19 4-41 8-13 8-29-14-8-13-22 2 14 17 20 0 19-8 32-12 20-8 40z" fill="#feaf88"/>
+      <path d="M856 154q13 6 28-1l1 5q-15 7-30 1z" fill="#df6572"/>
+      <circle cx="857" cy="160" r="3.5" fill="#ffdb87"/>
+      <path d="M1005-3Q942 25 878 33Q948 31 1007 9zM985 8Q942 48 932 73Q939 47 974 9z"/>
+      <use href="#sprig" transform="translate(1004 55) rotate(203) scale(1.35)"/>
+      <use href="#sprig" transform="translate(961 31) rotate(167) scale(.84)"/>
+      <use href="#sprig" transform="translate(988 10) rotate(170) scale(1.4)"/>
+      <use href="#sprig" transform="translate(939 -5) rotate(190)"/>
+      <use href="#sprig" transform="translate(996 230) rotate(-91) scale(1.4)"/>
+      <use href="#sprig" transform="translate(1008 236) rotate(-64)"/>
+      <use href="#sprig" transform="translate(508 269) scale(1.3)"/>
+      <use href="#sprig" transform="translate(541 262) rotate(15)"/>
+    </g>
+    <text x="53" y="125" fill="#fff5e9" font-family="Cambria, 'Times New Roman', serif" font-weight="bold" font-size="64" letter-spacing="-2" textLength="465" lengthAdjust="spacingAndGlyphs">Nguyễn Văn Hiếu</text>
+    <path d="M56 163h40" stroke="#ffaf94" stroke-width="4" stroke-linecap="round"/>
+    <text x="110" y="175" fill="#eddaff" font-family="'Segoe UI', Arial, sans-serif" font-weight="500" font-size="34" letter-spacing=".6">Odoo ERP Developer</text>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+name: Sync project topics
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/update_topics.py
+      - .github/workflows/topics.yml
+
+permissions:
+  contents: write
+
+concurrency: profile-topics
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' && github.repository == 'nicodolas/nicodolas'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Group public repositories by topic
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/update_topics.py
+
+      - name: Validate profile
+        run: python3 -B -m unittest discover -s tests
+
+      - name: Commit only a changed topic index
+        run: |
+          git diff --check -- README.md
+          if git diff --quiet -- README.md; then
+            echo "Topics are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: sync project topics"
+          git pull --rebase origin main
+          git push origin HEAD:main
